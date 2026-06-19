@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appcheck-debug-token"
+version = "1.0.0"
+description = "Register, list and delete Firebase App Check debug tokens from the CLI."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Bogdan Matasaru" }]
+keywords = [
+    "firebase",
+    "app-check",
+    "appcheck",
+    "debug-token",
+    "ios",
+    "simulator",
+    "cli",
+    "gcloud",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Build Tools",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/bogdanmatasaru/appcheck-debug-token"
+Issues = "https://github.com/bogdanmatasaru/appcheck-debug-token/issues"
+
+[project.scripts]
+appcheck-debug-token = "appcheck_debug_token:_entrypoint"
+
+[tool.setuptools]
+py-modules = ["appcheck_debug_token"]
